@@ -1,0 +1,26 @@
+documents:
+  - document_id: x5_9m_2025_rsbu
+    ticker: X5
+    company_name: ПАО Корпоративный центр ИКС 5
+    file_path: data/raw/reports/kcziks5_bo_9m_2025.pdf
+    document_type: quarterly_report
+    fiscal_year: 2025
+    fiscal_period: 9M
+    period_start: "2025-01-01"
+    period_end: "2025-09-30"
+    publication_date: "2025-11-14"
+    available_from: "2025-11-14"
+    source: manual_upload
+
+  - document_id: x5_q1_2026_rsbu
+    ticker: X5
+    company_name: ПАО Корпоративный центр ИКС 5
+    file_path: data/raw/reports/kcz-iks-5_rsbu_bo-1kv2026.pdf
+    document_type: quarterly_report
+    fiscal_year: 2026
+    fiscal_period: Q1
+    period_start: "2026-01-01"
+    period_end: "2026-03-31"
+    publication_date: "2026-04-30"
+    available_from: "2026-04-30"
+    source: manual_upload
